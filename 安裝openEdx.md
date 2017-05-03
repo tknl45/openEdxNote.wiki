@@ -99,7 +99,7 @@ ubuntu-16.04.2 (我VM安裝的iOS ubuntu-16.04.2-server-amd64.iso)
 
 > CREATE USER 'edx'@'%' IDENTIFIED BY 'edx';
 
-> GRANT ALL ON **.** TO 'edx '@'%' IDENTIFIED BY 'edx' WITH GRANT OPTION;
+> GRANT ALL ON \*.\* TO 'edx '@'%' IDENTIFIED BY 'edx' WITH GRANT OPTION;
 
 > FLUSH PRIVILEGES;
 
