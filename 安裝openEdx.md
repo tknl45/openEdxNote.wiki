@@ -41,18 +41,22 @@ ubuntu-16.04.2 (我VM安裝的iOS ubuntu-16.04.2-server-amd64.iso)
 
 
 找到 /home/edx/edx-ficus.3-0/apps/edx/edx-platform/lms/envs/common.py 關於 i18n 的設定
+
 `vi /home/edx/edx-ficus.3-0/apps/edx/edx-platform/lms/envs/common.py`
 > LANGUAGE_CODE = 'zh-tw'
 
 找到 /home/edx/edx-ficus.3-0/apps/edx/conf/lms.env.json 關於 i18n 的設定
+
 `vi /home/edx/edx-ficus.3-0/apps/edx/conf/lms.env.json`
 >  "LANGUAGE_CODE": "zh-tw",
 
 找到 /home/edx/edx-ficus.3-0/apps/edx/edx-platform/cms/envs/common.py 關於 i18n 的設定
+
 `vi /home/edx/edx-ficus.3-0/apps/edx/edx-platform/cms/envs/common.py`
 > LANGUAGE_CODE = 'zh-tw'
 
 找到 /home/edx/edx-ficus.3-0/apps/edx/conf/cms.env.json 關於 i18n 的設定
+
 `vi /home/edx/edx-ficus.3-0/apps/edx/conf/cms.env.json`
 >  "LANGUAGE_CODE": "zh-tw",
 
