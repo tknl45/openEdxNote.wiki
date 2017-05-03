@@ -22,13 +22,17 @@ ubuntu-16.04.2 (我VM安裝的iOS ubuntu-16.04.2-server-amd64.iso)
 
 ### 操作
 `cd edx-ficus.3-0`
+
 開啟服務
+
 `./ctlscript.sh start`
 
 關閉服務
+
 `./ctlscript.sh stop`
 
 重新開啟服務
+
 `./ctlscript.sh restart`
 
 連接mysql
@@ -95,7 +99,7 @@ ubuntu-16.04.2 (我VM安裝的iOS ubuntu-16.04.2-server-amd64.iso)
 
 > CREATE USER 'edx'@'%' IDENTIFIED BY 'edx';
 
-> GRANT ALL ON *.* TO 'edx '@'%' IDENTIFIED BY 'edx' WITH GRANT OPTION;
+> GRANT ALL ON **.** TO 'edx '@'%' IDENTIFIED BY 'edx' WITH GRANT OPTION;
 
 > FLUSH PRIVILEGES;
 
