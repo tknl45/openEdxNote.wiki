@@ -84,14 +84,19 @@ ubuntu-16.04.2 (我VM安裝的iOS ubuntu-16.04.2-server-amd64.iso)
 如果要提供mysql與mongodb可讓外部服務連線，需要先去除binding
 
 //編輯mysql設定
+
 vi edx-ficus.3-0/mysql/my.cnf
 
 //註解 bind 127.0.0.1
+
 #bind-address 127.0.0.1
 
 //建立對外連線帳號edx 密碼edx,權限全開
+
 CREATE USER 'edx'@'%' IDENTIFIED BY 'edx';
+
 GRANT ALL ON *.* TO 'edx '@'%' IDENTIFIED BY 'edx' WITH GRANT OPTION;
+
 FLUSH PRIVILEGES;
 
 
@@ -100,12 +105,15 @@ FLUSH PRIVILEGES;
 
 
 //編輯mongodb 設定
+
 vi edx-ficus.3-0/mongodb/mongodb.conf
 
 //註解 bind 127.0.0.1
+
 #bind_ip = 127.0.0.1
 
 //重新啟動
+
 ./ctlscript.sh restart mongodb
 
 
