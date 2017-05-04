@@ -22,4 +22,5 @@
 `</VirtualHost>`
 
 > vi /home/edx/edx-ficus.3-0/apache2/conf/httpd.conf
+
 `Listen 8080`
