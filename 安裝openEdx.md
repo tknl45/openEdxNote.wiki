@@ -18,7 +18,7 @@ ubuntu-16.04.2 (我VM安裝的iOS ubuntu-16.04.2-server-amd64.iso)
 
     http://localhost:18010 ： cms（teacher）
 
-    http://localhost/admin ： admin（admin）
+    http://localhost:8080/admin ： admin（admin）
 
 ### 操作
 `cd edx-ficus.3-0`
